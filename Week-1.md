@@ -1,5 +1,6 @@
 # vSphere Remote Access
-## To clarify how this was accessed, I was on Linux on my laptop and from within Linux, I accessed one of Champlain's view portal Windows 10 VM's and from within that VM was where I accessed vSphere.
+
+To clarify how this was accessed, I was on Linux on my laptop and from within Linux, I accessed one of Champlain's view portal Windows 10 VM's and from within that VM was where I accessed vSphere.
 
 ### vSphere Remote Access Deliverable
 ### SYS255 Spring 2020
@@ -27,10 +28,10 @@
 
 ### Deliverable 4: On wks01, research how to use the tracert command against champlain.edu with a maximum of three hops.  This command should illustrate how packets are being routed from your private LAN to your WAN Provide a screenshot showing your tracert command and hops 1-3. (1 points)
 
-### As with many commands, you can change certain properties by utilizing arguments, or args. In this case, setting the argument /h followed by the number of hops sets a custom hop count.
+As with many commands, you can change certain properties by utilizing arguments, or args. In this case, setting the argument /h followed by the number of hops sets a custom hop count.
 
 ![sys255-d4](https://user-images.githubusercontent.com/55714414/72927881-037f9a80-3d25-11ea-9d35-6f39d3c84b2a.PNG)
 
 ### Deliverable 5:  Consider this lab.  What technical terms or steps were you unfamiliar with?  Provide at least 3 examples (1 point).
 
-### I did not know that vSphere or our remote access virtual environments existed! vSphere allows you to create a virtual LAN and WANs through VMs that run a virtual firewall and a virtual client, where the firewall is running a Linux server and the client is Windows 10.
+I did not know that vSphere or our remote access virtual environments existed! vSphere allows you to create a virtual LAN and WANs through VMs that run a virtual firewall and a virtual client, where the firewall is running a Linux server and the client is Windows 10.
