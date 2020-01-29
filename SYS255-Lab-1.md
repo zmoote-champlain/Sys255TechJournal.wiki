@@ -1,1 +1,5 @@
-under construction
+![Moote_SYS255-Lab01-page-001](https://user-images.githubusercontent.com/55714414/73394271-47d1e400-42ab-11ea-9cf9-61ec805f60a9.jpg)
+![Moote_SYS255-Lab01-page-002](https://user-images.githubusercontent.com/55714414/73394270-47d1e400-42ab-11ea-87ff-2db27e8b04a4.jpg)
+![Moote_SYS255-Lab01-page-003](https://user-images.githubusercontent.com/55714414/73394268-47d1e400-42ab-11ea-856e-ab73029653b8.jpg)
+![Moote_SYS255-Lab01-page-004](https://user-images.githubusercontent.com/55714414/73394267-47d1e400-42ab-11ea-941d-ef3f1def39c1.jpg)
+![Moote_SYS255-Lab01-page-005](https://user-images.githubusercontent.com/55714414/73394266-47d1e400-42ab-11ea-8f6e-5074aed12c2d.jpg)
